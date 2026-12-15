@@ -113,10 +113,10 @@ links:
     color: "#3CB371"
     email: 
 
-  - url: https://evex.one/
+  - url: https://eval-exec.com/
     avatar: /images/avatar/exec.jpg
     name: EXEC
-    blog: Evil-EXEC
+    blog: Eval-EXEC
     desc: 嗷呜～～～🐺
     color: "#808080"
     email: 
